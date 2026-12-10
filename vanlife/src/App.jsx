@@ -8,7 +8,7 @@ import Vans from './Pages/Vans.jsx';
 export default function App() {
   return (
     <BrowserRouter>
-      <div className="mx-auto flex min-h-screen max-w-[550px] flex-col bg-[#FFF7ED] text-[#161616]">
+      <div className="mx-auto flex min-h-screen max-w-full flex-col bg-[#FFF7ED] text-[#161616]">
         <Header />
         <main className="flex flex-1 flex-col">
           <Routes>

@@ -4,7 +4,7 @@ import heroImage from "../assets/about-hero.jpg";
 export default function About() {
     return (
         <>
-            <img src={heroImage} alt="Person sitting on top of a camper van at night" className="h-[233px] w-full object-cover" />
+            <img src={heroImage} alt="Person sitting on top of a camper van at night" className="h-[233px] w-full object-cover md:h-[450px]" />
 
             <div className="px-7 py-14">
                 <h1 className="text-[32px] font-bold leading-[38px]">
